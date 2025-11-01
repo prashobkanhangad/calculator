@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+.packages
+.pub-cache
+.dart_tool
+
+# Build
+build/
+dist/
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flutter
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+
+# Generated files
+*.g.dart
+*.freezed.dart
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Temporary
+tmp/
+temp/
+
