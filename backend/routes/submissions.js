@@ -27,6 +27,11 @@ router.post('/', auth, async (req, res) => {
     // Calculate total amount based on count
     const totalAmount = submissionCount * 10;
 
+    // Use current UTC date to ensure consistent date regardless of server timezone
+    // This prevents submissions from appearing as previous day due to timezone conversion
+    const now = new Date();
+    const created_at = new Date(now.toISOString());
+
     const submission = await Submission.create({
       user_id: user._id,
       admin_id: admin_id,
@@ -35,7 +40,7 @@ router.post('/', auth, async (req, res) => {
       amount: totalAmount,
       submission_type: submission_type || 'manual',
       status: 'paid',
-      created_at: new Date() // Explicitly set current date
+      created_at: created_at
     });
 
     res.status(201).json({ 

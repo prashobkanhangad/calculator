@@ -1,5 +1,7 @@
 class ApiConfig {
   static const String baseUrl = 'http://localhost:5001/api';
+  // static const String baseUrl = 'http://13.233.40.245/api';
+
   
   // Auth endpoints
   static const String login = '/auth/login';
